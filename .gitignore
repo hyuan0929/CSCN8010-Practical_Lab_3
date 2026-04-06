@@ -1,0 +1,53 @@
+# =========================
+# Ignore dataset folders
+# =========================
+data/
+dataset/
+datasets/
+images/
+
+# =========================
+# Ignore model files
+# =========================
+*.h5
+*.keras
+*.ckpt
+*.pt
+*.pth
+
+# =========================
+# Ignore large generated files
+# =========================
+*.csv
+*.log
+*.tmp
+
+# =========================
+# Python cache
+# =========================
+__pycache__/
+*.pyc
+
+# =========================
+# Jupyter checkpoints
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# Virtual environments
+# =========================
+venv/
+env/
+.venv/
+
+# =========================
+# VS Code / IDE
+# =========================
+.vscode/
+.idea/
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
